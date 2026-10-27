@@ -53,12 +53,12 @@ I `docker-compose.yml`:
     image: docker.io/driftaegis/klarsprak:1
 ```
 
-Taggen `1` ger alla uppdateringar inom version 1; `X.Y` ger bara rättningar och `X.Y.Z` exakt en version. Alla inställningar beskrivs i [docker/README.md](Docker), och ändringarna listas i [CHANGELOG.md](https://github.com/VineDrinker/klarsprak/blob/main/CHANGELOG.md). Vill du bygga imagen själv från källkoden: `docker build -t klarsprak .` i repots rot.
+Taggen `1` ger alla uppdateringar inom version 1; `X.Y` ger bara rättningar och `X.Y.Z` exakt en version. Alla inställningar beskrivs i [docker/README.md](Docker), och ändringarna listas i [CHANGELOG.md](https://github.com/pissmyran/klarsprak/blob/main/CHANGELOG.md). Vill du bygga imagen själv från källkoden: `docker build -t klarsprak .` i repots rot.
 
 ## Bidra
 
-Frågor och idéer tas i [Discussions](https://github.com/VineDrinker/.github/discussions), fel och förslag som issues här. Läs [CONTRIBUTING.md](https://github.com/VineDrinker/.github/blob/main/CONTRIBUTING.md) innan du öppnar en pull request. Säkerhetsproblem rapporteras privat via fliken Security.
+Frågor och idéer tas i [Discussions](https://github.com/pissmyran/.github/discussions), fel och förslag som issues här. Läs [CONTRIBUTING.md](https://github.com/pissmyran/.github/blob/main/CONTRIBUTING.md) innan du öppnar en pull request. Säkerhetsproblem rapporteras privat via fliken Security.
 
 ## Licens
 
-MIT, se [LICENSE](https://github.com/VineDrinker/klarsprak/blob/main/LICENSE).
+MIT, se [LICENSE](https://github.com/pissmyran/klarsprak/blob/main/LICENSE).
